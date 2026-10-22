@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">Shop<span>Ease</span></a>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <button class="cart-button" id="cartToggle">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div>
+                <p class="eyebrow">YOUR EVERYDAY STORE</p>
+                <h1>Find Your Perfect Style.</h1>
+                <p>Discover great products at prices you'll love.</p>
+                <a href="#products" class="shop-btn">Shop Now</a>
+            </div>
+        </section>
+
+        <section class="products-section" id="products">
+            <h2>Popular Products</h2>
+
+            <div class="filters" id="categoryFilters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="electronics">Electronics</button>
+                <button class="filter-btn" data-category="fashion">Fashion</button>
+                <button class="filter-btn" data-category="home">Home</button>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+    </main>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="closeCart" class="close-btn">X</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+
+            <button id="checkoutBtn" class="checkout-btn">
+                Proceed to Checkout
+            </button>
+
+            <p class="checkout-note">Demo store — no payment processed.</p>
+        </div>
+    </aside>
+
+    <footer>
+        <p>© 2026 ShopEase. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
